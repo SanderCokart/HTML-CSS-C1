@@ -34,8 +34,10 @@ Favorieten, CV) styled by the stylesheets built across the lessons.
 php -S 127.0.0.1:8001 -t .
 ```
 
-Then open <http://127.0.0.1:8001/HTML%20Website/Home.html> (any static
-server works, e.g. `python -m http.server 8001`).
+No server needed — this is pure static HTML/CSS. Just open the file in
+your browser, e.g. `HTML Website\Home.html` or any lesson page in
+`HTML\` / `CSS\`. (A static server such as `php -S 127.0.0.1:8001 -t .`
+or `python -m http.server 8001` works too, but is optional.)
 
 ## Verify
 
